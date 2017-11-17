@@ -4,11 +4,11 @@ Concepts tha i have learned yet in angular
 1)load data from json.
             create typings.d.ts file in root folder(where index.html reside).
             put following code there
-                /*Module to read data from json file*/
+                `/*Module to read data from json file*/
                 declare module "*.json" {
                     const value: any;
                     export default value;
-                 }
+                 }`
         now in your service class get the json data read from file using 
                   import * as supportData from './api/supportData.json';
 
