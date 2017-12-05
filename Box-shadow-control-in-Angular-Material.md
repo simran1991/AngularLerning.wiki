@@ -7,3 +7,6 @@ card components of Angular Material.
     0px 0px 0px 0px rgba(0, 0, 0, 0.12)
 } 
 </pre>
+
+Example
+`<mat-expansion-panel class="mat-elevation-z0 bottom-shadow" >`
