@@ -13,7 +13,8 @@ This guide is same for integrating Swagger as well as any othe JS library
              "../node_modules/swagger-ui-dist/swagger-ui-standalone-preset.js"]
 </pre>
 
-3)Adding Library to angular environment using poly fills:
+3)Adding Library to angular environment using polyfills:
+add below code in pollyfills.ts
 <pre>
 import {SwaggerUIBundle, SwaggerUIStandalonePreset} from 'swagger-ui-dist';
 
