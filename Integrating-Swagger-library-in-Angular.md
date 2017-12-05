@@ -1,4 +1,4 @@
-This guide is same for integrating Swagger as well as any othe JS library
+This guide is same for integrating Swagger as well as any external JS library/Module
 1) Add library css file if any in external projects angular-cli.json under styles attribute as below:
 <pre>
 "styles": [
