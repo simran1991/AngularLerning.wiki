@@ -1,5 +1,5 @@
 This guide is same for integrating Swagger as well as any othe JS library
-1) add library css file if any in projects angular-cli.json under styles attribute as below:
+1) Add library css file if any in external projects angular-cli.json under styles attribute as below:
 <pre>
 "styles": [
         "styles.scss",
@@ -7,13 +7,13 @@ This guide is same for integrating Swagger as well as any othe JS library
       ]
 </pre>
 
-2)Add Library JS file in angular-cli.json as below:
+2)Include Library JS file in angular-cli.json as below:
 <pre>
  "scripts": ["../node_modules/swagger-ui-dist/swagger-ui-bundle.js",
              "../node_modules/swagger-ui-dist/swagger-ui-standalone-preset.js"]
 </pre>
 
-3)Adding Library to angular environment using polyfills:
+3)Making Module/library part of angular environment using polyfills:
 add below code in pollyfills.ts
 <pre>
 import {SwaggerUIBundle, SwaggerUIStandalonePreset} from 'swagger-ui-dist';
